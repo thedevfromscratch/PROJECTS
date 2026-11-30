@@ -1,5 +1,6 @@
 .navbar {
     display: inline;
+    list-style-type: bullet;
     justify-content: space-between;
 
 }
