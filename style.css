@@ -1,6 +1,16 @@
-.navbar {
-    display: inline;
-    list-style-type: bullet;
-    justify-content: space-between;
+div.square {
+    background-color: #b40000;
+    width:250px;
+    height:250px;
+    margin: 30px;
+
+    
+}
+.text1{
+
+    padding-left: 63px;
+    padding-right: 20px;
+    padding-top: 100px;
+    padding-bottom: 20px;
 
 }
