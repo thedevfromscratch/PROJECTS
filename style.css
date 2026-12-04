@@ -13,6 +13,7 @@ div.square {
     padding-right: 20px;
     padding-top: 100px;
     padding-bottom: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
 
@@ -38,10 +39,17 @@ div.circle {
 }
 
 div.triangle {
-    background-color: #00B4D8;
-    height: 250px;
-    width: 250px;
-   border-left:22px;
-   
 
+    height: 0px;
+    width: 0px;
+
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-bottom: 300px solid rgb(1, 72, 85);
+    background-color: transparent;
+
+   
+}
+.tritext{
+    margin-left: 90px;
 }
