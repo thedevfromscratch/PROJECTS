@@ -1,34 +1,35 @@
 body {
-  background-color: rgb(38, 12, 53);
-  color: white;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
 }
 
-table  {
-    border: 1px solid pink;
-    /* border-collapse: collapse; */
-    border-spacing: 20px;
-        border: 2px solid transparent;
-
+table {
+    border-spacing: 5px;
 }
-/* tr td{
-    border-collapse: collapse;
+
+
+tr {
     empty-cells: hide;
-    column-rule-color: rgb(0, 136, 255);
-} */
- tr{
-    border: 2px solid transparent;
-        border-spacing: 20px;
+}
 
 
- }
- td{
-        border: 2px solid green;
-            border-spacing: 20px;
-                border: 2px solid transparent;
+td {
+    border: hidden;
+    border: 2px solid rgb(8, 69, 73);
+}
 
+td.s-block {
+    background-color: rgb(255, 98, 132);
+}
 
+td.p-block {
+    background-color: skyblue;
+}
 
- }
-td.empty{
-    empty-cells: hide;
+td.d-block {
+    background-color: rgb(30, 255, 0);
+}
+
+td.f-block {
+    background-color: rgb(255, 187, 0);
 }
